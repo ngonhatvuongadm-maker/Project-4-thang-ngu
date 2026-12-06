@@ -23,16 +23,13 @@ AnimationClip:
     - time: 0
       value: {fileID: -1333989528306422963, guid: 6b09cf990c11c104bb00650c35156cab,
         type: 3}
-    - time: 0.25
-      value: {fileID: 2760427164684504735, guid: 6b09cf990c11c104bb00650c35156cab,
-        type: 3}
-    - time: 0.48333332
+    - time: 0.16666667
       value: {fileID: -6145872667730287161, guid: 6b09cf990c11c104bb00650c35156cab,
         type: 3}
-    - time: 0.73333335
+    - time: 0.33333334
       value: {fileID: 3108315301061666720, guid: 6b09cf990c11c104bb00650c35156cab,
         type: 3}
-    - time: 0.98333335
+    - time: 0.5
       value: {fileID: -1333989528306422963, guid: 6b09cf990c11c104bb00650c35156cab,
         type: 3}
     attribute: m_Sprite
@@ -58,7 +55,6 @@ AnimationClip:
       isSerializeReferenceCurve: 0
     pptrCurveMapping:
     - {fileID: -1333989528306422963, guid: 6b09cf990c11c104bb00650c35156cab, type: 3}
-    - {fileID: 2760427164684504735, guid: 6b09cf990c11c104bb00650c35156cab, type: 3}
     - {fileID: -6145872667730287161, guid: 6b09cf990c11c104bb00650c35156cab, type: 3}
     - {fileID: 3108315301061666720, guid: 6b09cf990c11c104bb00650c35156cab, type: 3}
     - {fileID: -1333989528306422963, guid: 6b09cf990c11c104bb00650c35156cab, type: 3}
@@ -67,7 +63,7 @@ AnimationClip:
     m_AdditiveReferencePoseClip: {fileID: 0}
     m_AdditiveReferencePoseTime: 0
     m_StartTime: 0
-    m_StopTime: 1
+    m_StopTime: 0.51666665
     m_OrientationOffsetY: 0
     m_Level: 0
     m_CycleOffset: 0
