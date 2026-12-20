@@ -160,6 +160,7 @@ MonoBehaviour:
   enemy:
     serializedVersion: 2
     m_Bits: 64
+  strength: 20
 --- !u!212 &435617854
 SpriteRenderer:
   serializedVersion: 2
@@ -229,7 +230,7 @@ Transform:
   m_GameObject: {fileID: 435617852}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 3.91, y: -0.29, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -485,7 +486,9 @@ GameObject:
   - component: {fileID: 1040216378}
   - component: {fileID: 1040216377}
   - component: {fileID: 1040216379}
+  - component: {fileID: 1040216381}
   - component: {fileID: 1040216380}
+  - component: {fileID: 1040216382}
   m_Layer: 6
   m_Name: enemy
   m_TagString: Untagged
@@ -562,7 +565,7 @@ Transform:
   m_GameObject: {fileID: 1040216376}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 5.14, y: -1.17, z: 0}
+  m_LocalPosition: {x: 0, y: -1.17, z: 0}
   m_LocalScale: {x: 0.8, y: 0.8, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -626,6 +629,52 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76f8bb6efafce43499220254acdc3ec5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::enemy
+  health: 0
+  maxhealth: 100
+--- !u!114 &1040216381
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1040216376}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15f1b63ac27c575488703e7c331f014c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BotMove
+  currentState: 0
+  rb: {fileID: 0}
+  change: 1
+  distanceToPlayer: 0
+  player: {fileID: 435617852}
+--- !u!50 &1040216382
+Rigidbody2D:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1040216376}
+  m_BodyType: 0
+  m_Simulated: 1
+  m_UseFullKinematicContacts: 0
+  m_UseAutoMass: 0
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_GravityScale: 0
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_Interpolate: 0
+  m_SleepingMode: 1
+  m_CollisionDetection: 0
+  m_Constraints: 0
 --- !u!1001 &667019673858931370
 PrefabInstance:
   m_ObjectHideFlags: 0
